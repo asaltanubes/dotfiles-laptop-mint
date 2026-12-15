@@ -1,0 +1,83 @@
+{
+  "nodes": {
+    "cspell-lsp": {
+      "inputs": {
+        "cspell-lsp-src": "cspell-lsp-src",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792274675,
+        "narHash": "sha256-z0TvnJ9TMBNtViEIJqGiQFQigrTBtQTVNeO9ZBON0oQ=",
+        "owner": "asaltanubes",
+        "repo": "cspell-lsp",
+        "rev": "35783ac2987a06aa08703320a4113f3c9562e684",
+        "type": "github"
+      },
+      "original": {
+        "owner": "asaltanubes",
+        "repo": "cspell-lsp",
+        "type": "github"
+      }
+    },
+    "cspell-lsp-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1752872258,
+        "narHash": "sha256-ZLZMVw0uvr4rQ9SKMVj1Sjoj+QeK2UL3RWsnzNRdPwI=",
+        "type": "tarball",
+        "url": "https://github.com/vlabo/cspell-lsp/archive/refs/tags/v1.1.5.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://github.com/vlabo/cspell-lsp/archive/refs/tags/v1.1.5.tar.gz"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797138132,
+        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797024251,
+        "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "cspell-lsp": "cspell-lsp",
+        "home-manager": "home-manager",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
