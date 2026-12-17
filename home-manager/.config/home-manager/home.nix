@@ -1,4 +1,4 @@
-{ config, pkgs, lib, cspell-lsp, isMint, genericLinux, ... }:
+{ config, pkgs, lib, cspell-lsp, isMint, genericLinux, username, ... }:
 let
   check-hm-updates = pkgs.writeShellApplication {
     name = "check-hm-updates";
@@ -9,8 +9,8 @@ in
   {
   # Home Manager needs a bit of information about you and the paths it should
   # manage.
-  home.username = "asaltanubes";
-  home.homeDirectory = "/home/asaltanubes";
+  home.username = username;
+  home.homeDirectory = "/home/"+username;
   targets.genericLinux.enable = genericLinux;
 
   # This value determines the Home Manager release that your configuration is

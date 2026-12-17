@@ -18,11 +18,11 @@
   outputs =
     { nixpkgs, home-manager, cspell-lsp, ... }:
     let
-      mkHome={isMint?false, system?"x86_64-linux", genericLinux?true}:
+      mkHome={isMint?false, system?"x86_64-linux", genericLinux?true, username?"asaltanubes"}:
         assert !(isMint && !genericLinux) || throw "Linux mint and not generic linux are incompatible";
        home-manager.lib.homeManagerConfiguration {
         pkgs=nixpkgs.legacyPackages.${system};
-        extraSpecialArgs = { inherit cspell-lsp isMint genericLinux; };
+        extraSpecialArgs = { inherit cspell-lsp isMint genericLinux username; };
 
         # Specify your home configuration modules here, for example,
         # the path to your home.nix.
@@ -35,5 +35,6 @@
     {
       homeConfigurations."asaltanubes" = mkHome { };
       homeConfigurations."asaltanubes@asaltanubes-Lenovo-V15-G2-ALC" = mkHome { isMint = true; };
+      homeConfigurations."gustavo@gustavo-XPS-9320" = mkHome { isMint = true; username = "gustavo"; };
     };
 }
