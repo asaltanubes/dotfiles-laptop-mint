@@ -32,6 +32,7 @@ in
     pkgs.tmux
     pkgs.typst
     pkgs.ripgrep
+    pkgs.jujutsu
 
     # Helix editor stuff
     pkgs.helix
